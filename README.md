@@ -3,7 +3,7 @@
 # 👋 Hi, I'm Ahmed Mohamed Ali
 ### Electrical Engineering Student | AI & Machine Learning Enthusiast
 
-[![Email](https://img.shields.io/badge/Email-ahmedawab10%40gmail.com-blue?style=flat-square&logo=gmail)](mailto:a7med8li@outlook.com)
+[![Email](https://img.shields.io/badge/Email-a7med8li%40outlook.com-blue?style=flat-square&logo=outlook)](mailto:a7med8li@outlook.com)
 [![GitHub](https://img.shields.io/badge/GitHub-a7med8li-181717?style=flat-square&logo=github)](https://github.com/a7med8li)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/a7med8li/)
 </div>
